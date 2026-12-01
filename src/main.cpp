@@ -72,13 +72,15 @@ int Q_DECL_IMPORT main(int argc, char* argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("partitionmanager")));
 
     KLocalizedString::setApplicationDomain("partitionmanager");
-    KAboutData aboutData (
+    KAboutData aboutData(
         QStringLiteral("partitionmanager"),
-        xi18nc("@title", "<application>KDE Partition Manager</application>"),
+        xi18nc("@title",
+               "<application>Chengyu Partition Manager</application>"),
         QStringLiteral(VERSION),
         xi18nc("@title", "Manage your disks, partitions and file systems"),
         KAboutLicense::GPL_V3,
-        xi18nc("@info:credit", "© 2008-2013 Volker Lanz\n© 2012-2020 Andrius Štikonas"));
+        xi18nc("@info:credit",
+               "© 2008-2013 Volker Lanz\n© 2012-2020 Andrius Štikonas"));
     aboutData.setOrganizationDomain(QByteArray("kde.org"));
     aboutData.setProductName(QByteArray("partitionmanager"));
 

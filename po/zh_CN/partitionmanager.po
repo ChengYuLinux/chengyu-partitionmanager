@@ -3566,3 +3566,8 @@ msgstr ""
 msgctxt "@title:menu"
 msgid "Columns"
 msgstr "列"
+
+#: src/main.cpp
+msgctxt "@title"
+msgid "<application>Chengyu Partition Manager</application>"
+msgstr "<application>澄屿分区管理器</application>"

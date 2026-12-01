@@ -3612,3 +3612,8 @@ msgstr "欄"
 #~ msgctxt "@title:menu"
 #~ msgid "Device Toolbar"
 #~ msgstr "裝置工具列"
+
+#: src/main.cpp
+msgctxt "@title"
+msgid "<application>Chengyu Partition Manager</application>"
+msgstr "<application>澄嶼磁碟分割管理員</application>"

@@ -4,6 +4,10 @@
      SPDX-License-Identifier: CC-BY-4.0
 -->
 
+# Chengyu Partition Manager
+
+澄屿分区管理器 · ChengYuLinux maintains this fork of [KDE partitionmanager](https://github.com/KDE/partitionmanager) from upstream tag `v26.08.3`. See the repository license files and upstream documentation below.
+
 # KDE Partition Manager
 
 <img src="https://invent.kde.org/kde/partitionmanager/raw/master/icons/sc-apps-partitionmanager.svg" align="right"
