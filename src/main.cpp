@@ -69,6 +69,9 @@ std::pair<QString, QString> parseDevice(const QString& selectedDevice)
 int Q_DECL_IMPORT main(int argc, char* argv[])
 {
     QApplication app(argc, argv);
+    if (qEnvironmentVariableIntValue("CHENGYU_SESSION") == 1) {
+        app.setStyle(QStringLiteral("ChengyuSuite"));
+    }
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("partitionmanager")));
 
     KLocalizedString::setApplicationDomain("partitionmanager");
