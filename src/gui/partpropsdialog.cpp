@@ -219,7 +219,7 @@ void PartPropsDialog::updateHideAndShow()
 
         QPalette palette = dialogWidget().noSetLabel().palette();
         QColor f = palette.color(QPalette::WindowText);
-        f.setAlpha(128);
+        f.setAlpha(qEnvironmentVariableIntValue("CHENGYU_SESSION") == 1 ? 220 : 128);
         palette.setColor(QPalette::WindowText, f);
         dialogWidget().noSetLabel().setPalette(palette);
     } else {
