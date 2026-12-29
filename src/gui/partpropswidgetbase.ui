@@ -202,7 +202,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
     </spacer>
    </item>
    <item row="0" column="0" colspan="3">
-    <widget class="PartWidget" name="m_PartWidget" native="true">
+    <widget class="GlassPartitionSegment" name="m_PartWidget" native="true">
      <property name="minimumSize">
       <size>
        <width>300</width>
@@ -417,9 +417,9 @@ SPDX-License-Identifier: GPL-3.0-or-later
  </widget>
  <customwidgets>
   <customwidget>
-   <class>PartWidget</class>
+   <class>GlassPartitionSegment</class>
    <extends>QWidget</extends>
-   <header>gui/partwidget.h</header>
+   <header>gui/glasspartitionsegment.h</header>
    <container>1</container>
   </customwidget>
  </customwidgets>

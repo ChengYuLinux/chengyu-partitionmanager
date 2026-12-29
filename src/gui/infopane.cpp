@@ -77,7 +77,7 @@ void InfoPane::createLabels(const QString& title, const QString& value, const in
 
     QPalette palette = labelTitle->palette();
     QColor f = palette.color(QPalette::WindowText);
-    f.setAlpha(128);
+    f.setAlpha(qEnvironmentVariableIntValue("CHENGYU_SESSION") == 1 ? 220 : 128);
     palette.setColor(QPalette::WindowText, f);
     labelTitle->setPalette(palette);
 

@@ -10,8 +10,7 @@
 #include "mainwindow.h"
 
 #include <core/partitiontable.h>
-
-#include <gui/partwidget.h>
+#include "gui/glasspartitionsegment.h"
 
 #include <QMouseEvent>
 
@@ -40,7 +39,7 @@ void PartTableWidget::setPartitionTable(const PartitionTable* ptable)
 
     if (partitionTable() != nullptr) {
         for (const auto &p : partitionTable()->children()) {
-            PartWidget* w = new PartWidget(this, p);
+            auto *w = new GlassPartitionSegment(this, p);
             w->setVisible(true);
             w->setFileSystemColorCode(GuiHelpers::fileSystemColorCodesFromSettings());
             const auto children = w->childWidgets();
